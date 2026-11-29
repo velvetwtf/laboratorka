@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:C:/Users/velvet/Downloads/LR №7.md",
+                "file": "Шаблон Obsidian/Laboratory works/deadline 2/LR №1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LR №7"
+              "title": "LR №1"
             }
           }
         ]
@@ -188,8 +188,20 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "e7b063dbb4511ca4",
+  "active": "69218430bb5ca0e2",
   "lastOpenFiles": [
+    "deadline_2/lr2/6.py",
+    "deadline_2/lr2/5.py",
+    "deadline_2/lr2/4.py",
+    "deadline_2/lr2/3.py",
+    "deadline_2/lr2/2.py",
+    "deadline_2/lr2/1.py",
+    "deadline_2/lr2",
+    "deadline_2/lr1/7.py",
+    "deadline_2/lr1/6.py",
+    "deadline_2/lr1/5.py",
+    "deadline_2/lr1/4.py",
+    "file:C:/Users/velvet/Downloads/LR №7.md",
     "Шаблон Obsidian/Laboratory works/deadline 1/LR №5.md",
     "file:C:/Users/velvet/Downloads/LR №6.md",
     "file:C:/Users/velvet/Downloads/LR №4 (Домашнее задание).md",
@@ -198,7 +210,6 @@
     "Шаблон Obsidian/Дополнительные материалы.md",
     "Шаблон Obsidian/Полезные ссылки.md",
     "Шаблон Obsidian/Синтаксис Obsidian.md",
-    "Без названия.base",
     "Без названия.canvas",
     "лр 2.md",
     "Шаблон Obsidian/Theoretical materials/deadline 1/Основы работы с mermaid.md",
@@ -209,7 +220,6 @@
     "Шаблон Obsidian/Laboratory works/deadline 1/LR №1.md",
     "Шаблон Obsidian/images/Pasted image 20250901222355.png",
     "Шаблон Obsidian/images/Pasted image 20250901222259.png",
-    "Шаблон Obsidian/images/Система_контроля_версий_Git-242764-d7bf88.pdf",
     "Шаблон Obsidian/Tests/KR №2.md",
     "Шаблон Obsidian/Дополнительные работы/Addititonal LR №1.md",
     "Шаблон Obsidian/Отчеты/Лабораторная №2.md"
