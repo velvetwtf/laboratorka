@@ -1,0 +1,177 @@
+{
+  "history": {
+    "2025-03-16": {
+      "words": 2041,
+      "characters": 13324,
+      "sentences": 47,
+      "pages": 6.8,
+      "files": 3,
+      "footnotes": 0,
+      "citations": 0,
+      "totalWords": 606,
+      "totalCharacters": 3131,
+      "totalSentences": 5,
+      "totalFootnotes": 0,
+      "totalCitations": 0,
+      "totalPages": 2
+    }
+  },
+  "modifiedFiles": {
+    "Materials/Basic/Getting Started.md": {
+      "words": {
+        "initial": 0,
+        "current": 294
+      },
+      "characters": {
+        "initial": 1,
+        "current": 2173
+      },
+      "sentences": {
+        "initial": 1,
+        "current": 21
+      },
+      "footnotes": {
+        "initial": 0,
+        "current": 0
+      },
+      "citations": {
+        "initial": 0,
+        "current": 0
+      },
+      "pages": {
+        "initial": 0,
+        "current": 1
+      }
+    },
+    "Materials/Basic/Fiches.md": {
+      "words": {
+        "initial": 1,
+        "current": 253
+      },
+      "characters": {
+        "initial": 1,
+        "current": 1842
+      },
+      "sentences": {
+        "initial": 1,
+        "current": 9
+      },
+      "footnotes": {
+        "initial": 0,
+        "current": 0
+      },
+      "citations": {
+        "initial": 0,
+        "current": 0
+      },
+      "pages": {
+        "initial": 0,
+        "current": 0.8
+      }
+    },
+    "Materials/Basic/tour/tour.md": {
+      "words": {
+        "initial": 0,
+        "current": 895
+      },
+      "characters": {
+        "initial": 1,
+        "current": 6226
+      },
+      "sentences": {
+        "initial": 1,
+        "current": 16
+      },
+      "footnotes": {
+        "initial": 0,
+        "current": 0
+      },
+      "citations": {
+        "initial": 0,
+        "current": 0
+      },
+      "pages": {
+        "initial": 0,
+        "current": 3
+      }
+    },
+    "Данные по поездке/Самолёты.md": {
+      "words": {
+        "initial": 0,
+        "current": 84
+      },
+      "characters": {
+        "initial": 1,
+        "current": 431
+      },
+      "sentences": {
+        "initial": 0,
+        "current": 2
+      },
+      "footnotes": {
+        "initial": 0,
+        "current": 0
+      },
+      "citations": {
+        "initial": 0,
+        "current": 0
+      },
+      "pages": {
+        "initial": 0,
+        "current": 0.3
+      }
+    },
+    "Данные по поездке/Отели.md": {
+      "words": {
+        "initial": 0,
+        "current": 150
+      },
+      "characters": {
+        "initial": 1,
+        "current": 1030
+      },
+      "sentences": {
+        "initial": 0,
+        "current": 2
+      },
+      "footnotes": {
+        "initial": 0,
+        "current": 0
+      },
+      "citations": {
+        "initial": 0,
+        "current": 0
+      },
+      "pages": {
+        "initial": 0,
+        "current": 0.5
+      }
+    },
+    "Данные по поездке/Маршрут поездов.md": {
+      "words": {
+        "initial": 1,
+        "current": 367
+      },
+      "characters": {
+        "initial": 1,
+        "current": 1628
+      },
+      "sentences": {
+        "initial": 1,
+        "current": 1
+      },
+      "footnotes": {
+        "initial": 0,
+        "current": 0
+      },
+      "citations": {
+        "initial": 0,
+        "current": 0
+      },
+      "pages": {
+        "initial": 0,
+        "current": 1.2
+      }
+    }
+  }
+}

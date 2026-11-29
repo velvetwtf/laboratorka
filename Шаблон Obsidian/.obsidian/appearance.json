@@ -1,0 +1,12 @@
+{
+  "theme": "moonstone",
+  "cssTheme": "AnuPpuccin",
+  "baseFontSize": 20,
+  "enabledCssSnippets": [
+    "custom-rainbow-colors",
+    "extended-colorschemes",
+    "custom-background",
+    "floating-search-bar"
+  ],
+  "accentColor": "#292631"
+}

@@ -1,0 +1,269 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Laboratory works/deadline 3/LR №3.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "LR №3"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "aa3db5699616737e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f70e8f61b21436a8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e99b416434315a35",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "a4b7925d35da74f6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "042711305c49608e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 228.5086555480957
+  },
+  "right": {
+    "id": "2cf6a287c3f596d7",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a4d2961c20dbd4d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a8d69cbd2f3c687",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Materials/Basic/tour/tour.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for tour"
+            }
+          },
+          {
+            "id": "cc761aa080e5d402",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Materials/Basic/tour/tour.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from tour"
+            }
+          },
+          {
+            "id": "9cd4de6c37b55371",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d8b775531cd9507e",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
+            }
+          },
+          {
+            "id": "20c20f94c6987446",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "e99c9fbac17adc02",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          },
+          {
+            "id": "eb79151b6d6ee262",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 232.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "personal-assistant:Obsidian Assistant": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "callout-manager:Insert Callout": false,
+      "homepage:Open homepage": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-advanced-slides:Show Slide Preview": false,
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "random-note:Открыть случайную заметку": false
+    }
+  },
+  "active": "e7a7b303c61786dc",
+  "lastOpenFiles": [
+    "Laboratory works/deadline 3/LR №3.5.md",
+    "Laboratory works/deadline 3/LR №4.md",
+    "Laboratory works/deadline 3/LR №3.md",
+    "Laboratory works/deadline 3/LR №2.md",
+    "Laboratory works/deadline 3/LR №1.md",
+    "Laboratory works/deadline 2/LR №6.md",
+    "Laboratory works/deadline 2/LR №7.md",
+    "Laboratory works/deadline 2/LR №5.md",
+    "Laboratory works/deadline 2/LR №4.md",
+    "Laboratory works/deadline 2/LR №3.md",
+    "Theoretical materials/deadline 2/Списки.md",
+    "Theoretical materials/deadline 2/Словари.md",
+    "Laboratory works/deadline 2/LR №2.md",
+    "Theoretical materials/deadline 2/Цикл for.md",
+    "Laboratory works/deadline 2/LR №1.md",
+    "Отчеты/Лабораторная №3.md",
+    "Tests/KR №1.md",
+    "Laboratory works/deadline 1/LR №3 (Дополнительная).md",
+    "Laboratory works/deadline 1/LR №7.md",
+    "Laboratory works/deadline 1/LR №6.md",
+    "Laboratory works/deadline 1/LR №5.md",
+    "Laboratory works/deadline 1/LR №4 (Домашнее задание).md",
+    "Отчеты/Лабораторная №1.md",
+    "Отчеты/Лабораторная №2.md",
+    "Laboratory works/deadline 1/LR №2 (Variants).md",
+    "Laboratory works/deadline 1/LR №1 (Variants).md",
+    "images/Система_контроля_версий_Git-242764-d7bf88.pdf",
+    "Tests",
+    "Theoretical materials/deadline 2",
+    "Theoretical materials/deadline 1",
+    "Laboratory works/deadline 2",
+    "Laboratory works/deadline 1",
+    "images/Pasted image 20250918093144.png",
+    "images/Pasted image 20250918093047.png",
+    "images/Pasted image 20250918092806.png",
+    "images/Pasted image 20250918092757.png",
+    "images/Pasted image 20250918092743.png",
+    "images/Pasted image 20250918092622.png",
+    "images/Pasted image 20250903161700.png",
+    "images/Pasted image 20250903160843.png",
+    "Lection",
+    "images/Pasted image 20250902142455.png",
+    "images/Pasted image 20250902122156.png",
+    "Отчеты",
+    "Additional",
+    "images"
+  ]
+}
