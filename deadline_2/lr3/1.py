@@ -8,10 +8,8 @@ fruits = {
 for fruit, count in fruits.items():
     print(f"за прилавком есть {count} {fruit}")
 
-# Продали 2 яблока
 fruits["яблоки"] -= 2
 
-# Ашот украл все арбузы
 fruits["арбузы"] = 0
 
 print("-" * 30)
