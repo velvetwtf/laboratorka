@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "8dacc50f59fc727e",
+        "id": "cbbd810aa73699e5",
         "type": "tabs",
         "children": [
           {
-            "id": "d669ea3676ab4064",
+            "id": "d6dfebc2ccf4e2af",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -181,7 +181,7 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "d669ea3676ab4064",
+  "active": "d6dfebc2ccf4e2af",
   "lastOpenFiles": [
     "deadline_3/lr4/лабораторная работа №4.md",
     "deadline_3/lr4"
